@@ -1,0 +1,4 @@
+{
+  "description": "Solutions to a data cleaning and analysis exercise on the Titanic passenger data, producing data visualisations of survival, age, passenger class and fare. The second part analyses a network traffic log, plotting packets and events over time.",
+  "homepage": "https://github.com/A00349034/titanic-matplotlib-dv-py"
+}

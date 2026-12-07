@@ -1,0 +1,37 @@
+{
+  "recommendations": [
+    // Python
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-python.debugpy",
+    "ms-python.pylint",
+    "ms-python.black-formatter",
+    "ms-python.isort",
+    "njpwerner.autodocstring",
+    "kevinrose.vsc-python-indent",
+    "sonarsource.sonarlint-vscode",
+
+    // Jupyter
+    "ms-toolsai.jupyter",
+    "ms-toolsai.jupyter-renderers",
+
+    // Markdown
+    "shd101wyy.markdown-preview-enhanced",
+    "bierner.markdown-preview-github-styles",
+    "yzhang.markdown-all-in-one",
+    "davidanson.vscode-markdownlint",
+    "darkriszty.markdown-table-prettify",
+
+    // CSV data
+    "mechatroner.rainbow-csv",
+    "phoihos.csv-to-md-table",
+
+    // Writing, finding and tracking
+    "streetsidesoftware.code-spell-checker",
+    "fanaticpythoner.better-todo-tree",
+    "mayerwin.explorer-file-filter",
+    "christian-kohler.path-intellisense",
+    "nifty.nifty-rewrap",
+    "eamodio.gitlens"
+  ]
+}

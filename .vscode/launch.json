@@ -1,0 +1,61 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "All exercises",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/exercise.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Exercise 1: Box plots",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/mpl_titanic1.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Exercise 2: Pie charts",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/mpl_titanic2.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Exercise 3: Four visualisations",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/mpl_titanic3.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Exercise 4: Stacked bar charts",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/mpl_titanic4.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Part 2: Network intrusions",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/mpl_net_viz.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Current file",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${file}",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
