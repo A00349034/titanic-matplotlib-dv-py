@@ -2,8 +2,8 @@
 Run every exercise for the submission: the four Titanic exercises of
 Part 1, then the network intrusions visualisations of Part 2.
 
-Each one opens its figure in a window. Close the window to save the PNG
-and move on to the next.
+Each one saves its PNG, then opens its figure in a window. Close the window
+to move on to the next.
 
 
 @author: Mark Crowe
